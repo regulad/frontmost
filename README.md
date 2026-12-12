@@ -54,6 +54,12 @@ Built and verified on an iPad mini 4, iOS 15.8.2, RootHide (Dopamine 2):
 Safari in front reads Safari, the home screen reads `{}`, and `bookie-jb`'s
 device read shows the same through the link.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the models Claude Fable 5 and Claude Opus 5.5 was
+used to accelerate the iteration of this project.
+
 ## Licence
 
 AGPL-3.0-or-later, like the service it was written for.
